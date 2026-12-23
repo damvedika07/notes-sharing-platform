@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Upload Notes</title>
+<link rel="stylesheet" href="upload.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Upload Study Notes</h1>
+
+<form id="uploadForm">
+
+<input
+type="text"
+id="title"
+placeholder="Note Title"
+required>
+
+<select id="subject" required>
+<option value="">Select Subject</option>
+<option>Java</option>
+<option>DBMS</option>
+<option>HTML</option>
+<option>CSS</option>
+<option>JavaScript</option>
+<option>Python</option>
+</select>
+
+<input
+type="file"
+id="file"
+accept=".pdf,.doc,.docx,.ppt,.pptx"
+required>
+
+<button type="submit">
+Upload Notes
+</button>
+
+</form>
+
+<div id="status"></div>
+
+</div>
+
+<script type="module" src="upload.js"></script>
+
+</body>
+</html>

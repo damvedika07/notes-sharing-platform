@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login - NotesHub</title>
+<link rel="stylesheet" href="auth.css">
+</head>
+<body>
+
+<div class="container">
+<div class="form-box">
+
+<h2>Login</h2>
+
+<form id="loginForm">
+
+<input type="email"
+id="loginEmail"
+placeholder="Email Address"
+required>
+
+<div class="password-box">
+<input type="password"
+id="loginPassword"
+placeholder="Password"
+required>
+
+<span onclick="toggleLoginPassword()">👁️</span>
+</div>
+
+<button type="submit">Login</button>
+
+<p>
+Don't have an account?
+<a href="signup.html">Register</a>
+</p>
+
+</form>
+
+</div>
+</div>
+
+<script type="module" src="auth.js"></script>
+
+</body>
+</html>

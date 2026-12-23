@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Browse Notes</title>
+<link rel="stylesheet" href="browse.css">
+</head>
+<body>
+
+<header>
+
+<h1>Browse Notes</h1>
+
+<button id="darkModeBtn">
+🌙 Dark Mode
+</button>
+
+</header>
+
+<div class="controls">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search Notes...">
+
+<select id="subjectFilter">
+<option value="all">All Subjects</option>
+<option value="Java">Java</option>
+<option value="DBMS">DBMS</option>
+<option value="HTML">HTML</option>
+<option value="CSS">CSS</option>
+<option value="JavaScript">JavaScript</option>
+</select>
+
+</div>
+
+<div id="notesContainer"></div>
+
+<script type="module"
+src="browse.js"></script>
+
+</body>
+</html>

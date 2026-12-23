@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - NotesHub</title>
+<link rel="stylesheet" href="dashboard.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<div class="sidebar">
+
+<h2>NotesHub</h2>
+
+<ul>
+<li><a href="#"><i class="fas fa-home"></i> Dashboard</a></li>
+<li><a href="#"><i class="fas fa-upload"></i> Upload Notes</a></li>
+<li><a href="#"><i class="fas fa-book"></i> Browse Notes</a></li>
+<li><a href="#"><i class="fas fa-user"></i> Profile</a></li>
+<li><a href="#" id="logoutBtn"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+</ul>
+
+</div>
+
+<div class="main-content">
+
+<header>
+<h1>Welcome Back 👋</h1>
+</header>
+
+<section class="stats">
+
+<div class="card">
+<h2 id="uploads">25</h2>
+<p>Total Uploads</p>
+</div>
+
+<div class="card">
+<h2 id="downloads">560</h2>
+<p>Total Downloads</p>
+</div>
+
+<div class="card">
+<h2 id="likes">132</h2>
+<p>Likes</p>
+</div>
+
+<div class="card">
+<h2 id="followers">78</h2>
+<p>Followers</p>
+</div>
+
+</section>
+
+<section class="profile">
+
+<div class="profile-card">
+
+<img src="https://i.pravatar.cc/150?img=5">
+
+<h3>Student Name</h3>
+
+<p>Computer Science Engineering</p>
+
+<p>Email: student@gmail.com</p>
+
+</div>
+
+</section>
+
+<section class="recent-notes">
+
+<h2>Recent Uploads</h2>
+
+<table>
+
+<tr>
+<th>Title</th>
+<th>Subject</th>
+<th>Downloads</th>
+</tr>
+
+<tr>
+<td>Java Notes</td>
+<td>Java</td>
+<td>120</td>
+</tr>
+
+<tr>
+<td>DBMS Notes</td>
+<td>Database</td>
+<td>95</td>
+</tr>
+
+<tr>
+<td>HTML CSS JS</td>
+<td>Web Development</td>
+<td>150</td>
+</tr>
+
+</table>
+
+</section>
+
+</div>
+
+<script type="module" src="dashboard.js"></script>
+<section class="trending">
+
+<h2>Trending Notes</h2>
+
+<div class="note-card">
+Java Programming Notes
+🔥 500 Downloads
+</div>
+
+<div class="note-card">
+DBMS Complete Guide
+🔥 350 Downloads
+</div>
+
+</section>
+
+</body>
+</html>
